@@ -2,7 +2,7 @@
 
 AI Product Developer at Techgene Solutions, Hyderabad. I take products from R&D to production: requirements, development, testing, deployment and user management.
 
-**[Portfolio](https://venkata-sai-reddy.vercel.app)** | **[LinkedIn](https://www.linkedin.com/in/marthalavenkatasaireddy)** | **[Email](mailto:raceme.venkatsaireddy@gmail.com)**
+**[Portfolio](https://venkatasaireddy.vercel.app)** | **[LinkedIn](https://www.linkedin.com/in/marthalavenkatasaireddy)** | **[Email](mailto:raceme.venkatsaireddy@gmail.com)**
 
 ## What I work on
 
