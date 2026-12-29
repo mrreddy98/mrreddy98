@@ -1,13 +1,15 @@
 # Hi, I'm Marthala Venkata Sai Reddy
 
-AI Product Developer at Techgene Solutions, Hyderabad. I build Python backends, AI-powered business tools and the pipelines that test and ship them.
+AI Product Developer at Techgene Solutions, Hyderabad. I take products from R&D to production: requirements, development, testing, deployment and user management.
 
-## What I work with
+**[Portfolio](https://venkata-sai-reddy.vercel.app)** | **[LinkedIn](https://www.linkedin.com/in/marthalavenkatasaireddy)** | **[Email](mailto:raceme.venkatsaireddy@gmail.com)**
 
-- **Backend:** Python, FastAPI, Celery
-- **Cloud and CI/CD:** Azure Container Apps, GitHub Actions
-- **Testing:** pytest, Playwright
-- **Data and ML:** pandas, scikit-learn, Keras, SQL
+## What I work on
+
+- **AI product development:** Python, FastAPI, Celery, Next.js, and LLM integration with Claude, OpenAI, Gemini and Groq
+- **Research and development:** comparing models, tools and hosting before development starts
+- **QA framework:** one testing standard for every application, using pytest and Playwright
+- **DevOps:** GitHub Actions and Docker, with deployments on VPS and AWS Amplify, and earlier on Azure Container Apps
 
 ## Selected projects
 
